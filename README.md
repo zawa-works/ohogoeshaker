@@ -1,8 +1,8 @@
-# スマホを喘がせるサイト
+# オホ声シェイカー
 
 スマホを振ると、漫画のような縦書きの描き文字が浮かんで消えるWebアプリです。
 
-[GitHub Pagesで開く](https://zawa-works.github.io/sumahoaegi/)
+[GitHub Pagesで開く](https://zawa-works.github.io/ohogoeshaker/)
 
 ## 使い方
 
